@@ -1,0 +1,1055 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Peakador – Online Shopping in Bangladesh | Everyday Essentials, Cash on Delivery</title>
+<meta name="description" content="Shop kitchenware, home appliances, gadgets, Islamic items and everyday essentials online in Bangladesh. Cash on delivery in 64 districts, 7-day easy returns.">
+<link rel="canonical" href="https://www.peakador.com.bd/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Peakador">
+<meta property="og:title" content="Peakador – Everyday Essentials, All in One Place">
+<meta property="og:description" content="Kitchen, home, gadgets & more. Cash on delivery all over Bangladesh.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1600489000022-c2086d79f9d4?w=1200&h=630&fit=crop">
+<meta name="theme-color" content="#1B0D57">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+ {"@type":"Organization","name":"Peakador","url":"https://www.peakador.com.bd/","logo":"https://www.peakador.com.bd/logo.png","telephone":"+8801740660404","email":"info@peakador.com.bd","address":{"@type":"PostalAddress","streetAddress":"160/D Baganbari, M.A. Halim Sarak, Rupali House","addressLocality":"Dhaka Cantonment","addressRegion":"Dhaka","addressCountry":"BD"},"sameAs":["https://www.facebook.com/people/Peakador/61577588366287/","https://www.youtube.com/@peakador"]},
+ {"@type":"WebSite","name":"Peakador","url":"https://www.peakador.com.bd/","potentialAction":{"@type":"SearchAction","target":"https://www.peakador.com.bd/catalog?search={q}","query-input":"required name=q"}}
+]}
+</script>
+<!--
+  PEAKADOR HOMEPAGE DEMO (design prototype)
+  - Static HTML/CSS/JS meant to be converted into Laravel Blade partials (OmniMart theme).
+  - Elements with class "mp-only" are MULTI-VENDOR placeholders: hidden by default,
+    shown when <body> has class "mp". Ship them disabled; switch on when marketplace launches.
+  - Product data is sample content. Images: Unsplash (free licence), for demo only.
+-->
+<style>
+:root{
+  --navy:#1B0D57; --navy-2:#2B1B80; --navy-3:#0F0738;
+  --red:#E4252C; --red-2:#C3171E;
+  --amber:#FFB020; --green:#0F9D58; --wa:#25D366;
+  --bg:#F3F4F9; --card:#fff; --ink:#15122E; --muted:#6C6987; --line:#E7E6F0; --soft:#F7F7FB;
+  --r:14px; --r-sm:10px;
+  --shadow:0 1px 2px rgba(21,18,46,.05),0 4px 14px rgba(21,18,46,.05);
+  --shadow-h:0 10px 30px rgba(21,18,46,.12);
+  --wrap:1280px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Plus Jakarta Sans","Hind Siliguri",system-ui,sans-serif;font-size:14px;color:var(--ink);background:var(--bg);line-height:1.45;-webkit-font-smoothing:antialiased}
+body.bn{font-family:"Hind Siliguri","Plus Jakarta Sans",system-ui,sans-serif}
+a{color:inherit;text-decoration:none}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;border:0;background:none}
+img{display:block;max-width:100%}
+svg.i{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+svg.i.sm{width:16px;height:16px}
+svg.i.xs{width:14px;height:14px}
+svg.i.fill{fill:currentColor;stroke:none}
+.wrap{width:min(var(--wrap),100% - 32px);margin-inline:auto}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+body:not(.mp) .mp-only{display:none!important}
+.bn-text{font-family:"Hind Siliguri",sans-serif}
+
+/* ---------- Top bar ---------- */
+.topbar{background:var(--navy-3);color:#CFCBEA;font-size:12.5px}
+.topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:36px;gap:16px}
+.topbar .l,.topbar .r{display:flex;align-items:center;gap:18px}
+.topbar a:hover{color:#fff}
+.topbar .pill{display:inline-flex;align-items:center;gap:6px}
+.topbar .hl{color:var(--amber);font-weight:600}
+.topbar .sell{color:#fff;font-weight:700;background:var(--red);padding:3px 10px;border-radius:99px}
+.lang{display:inline-flex;border:1px solid #3A2F78;border-radius:99px;overflow:hidden}
+.lang button{padding:2px 9px;font-size:12px;color:#CFCBEA}
+.lang button.on{background:#fff;color:var(--navy);font-weight:700}
+
+/* ---------- Header ---------- */
+.site-head{position:sticky;top:0;z-index:50;background:#fff;transition:box-shadow .2s}
+.site-head.scrolled{box-shadow:0 6px 20px rgba(21,18,46,.08)}
+.head-main .wrap{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:28px;height:78px}
+.logo{display:flex;flex-direction:column;line-height:1}
+.logo .word{display:flex;align-items:center;font-weight:800;font-size:27px;letter-spacing:.5px;color:var(--navy)}
+.logo .word svg{width:25px;height:24px;margin:0 1px 2px}
+.logo small{font-size:9.5px;letter-spacing:2.6px;color:var(--muted);font-weight:700;margin-top:4px}
+.search{position:relative}
+.search form{display:flex;height:46px;border:2px solid var(--navy);border-radius:12px;overflow:hidden;background:#fff}
+.search select{border:0;background:var(--soft);padding:0 12px;font-size:13px;font-weight:600;color:var(--navy);border-right:1px solid var(--line);outline:0;max-width:160px}
+.search input{flex:1;border:0;outline:0;padding:0 16px;min-width:0}
+.search button{background:var(--navy);color:#fff;padding:0 22px;display:flex;align-items:center;gap:8px;font-weight:700}
+.search button:hover{background:var(--navy-2)}
+.trending{display:flex;gap:6px;margin-top:7px;font-size:12px;color:var(--muted);white-space:nowrap;overflow:hidden}
+.trending a{background:var(--soft);border:1px solid var(--line);padding:1px 9px;border-radius:99px}
+.trending a:hover{border-color:var(--navy);color:var(--navy)}
+.head-actions{display:flex;align-items:center;gap:6px}
+.ha{display:flex;align-items:center;gap:9px;padding:8px 10px;border-radius:12px;position:relative}
+.ha:hover{background:var(--soft)}
+.ha .t{display:flex;flex-direction:column;line-height:1.15}
+.ha .t small{color:var(--muted);font-size:11.5px}
+.ha .t b{font-size:13.5px}
+.ha .count{position:absolute;top:3px;left:24px;background:var(--red);color:#fff;font-size:10.5px;font-weight:700;min-width:18px;height:18px;border-radius:99px;display:grid;place-items:center;padding:0 4px;border:2px solid #fff}
+.ha.wa{background:#E9FBF0;color:#0B7A3B}
+.ha.wa:hover{background:#D7F7E4}
+.ha.cart .ico{background:var(--navy);color:#fff;width:40px;height:40px;border-radius:12px;display:grid;place-items:center}
+.ha.cart .count{left:30px}
+
+/* nav */
+.head-nav{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff}
+.head-nav .wrap{display:flex;align-items:center;gap:22px;height:48px}
+.allcats{position:relative;height:100%;display:flex;align-items:center}
+.allcats>button{background:var(--navy);color:#fff;height:48px;padding:0 18px;display:flex;align-items:center;gap:10px;font-weight:700;width:248px}
+.allcats>button .i:last-child{margin-left:auto}
+.mega{position:absolute;top:100%;left:0;width:min(920px,92vw);background:#fff;border-radius:0 0 var(--r) var(--r);box-shadow:var(--shadow-h);padding:22px;display:none;grid-template-columns:repeat(4,1fr);gap:18px 26px;z-index:60}
+.allcats:hover .mega,.allcats:focus-within .mega{display:grid}
+.mega h4{font-size:13.5px;color:var(--navy);margin-bottom:6px;display:flex;align-items:center;gap:8px}
+.mega h4 img{width:26px;height:26px;border-radius:50%;object-fit:cover}
+.mega a{display:block;font-size:13px;color:var(--muted);padding:2px 0}
+.mega a:hover{color:var(--red)}
+.navlinks{display:flex;gap:4px;align-items:center;overflow-x:auto;scrollbar-width:none;flex:1}
+.navlinks::-webkit-scrollbar{display:none}
+.navlinks a{padding:6px 11px;border-radius:8px;font-weight:600;font-size:13.5px;white-space:nowrap;display:flex;align-items:center;gap:6px}
+.navlinks a:hover{background:var(--soft);color:var(--navy)}
+.navlinks a.hot{color:var(--red)}
+.nav-right{display:flex;align-items:center;gap:8px;font-size:13px;font-weight:600;white-space:nowrap}
+.nav-right .combo{background:#FFF4DC;color:#9A5B00;padding:6px 12px;border-radius:99px;display:flex;align-items:center;gap:6px}
+
+/* ---------- Hero ---------- */
+.hero{display:grid;grid-template-columns:248px 1fr 290px;gap:16px;margin-top:16px}
+.side-cats{background:#fff;border-radius:var(--r);box-shadow:var(--shadow);padding:8px;height:420px;overflow:auto;scrollbar-width:thin}
+.side-cats a{display:flex;align-items:center;gap:10px;padding:7px 10px;border-radius:10px;font-weight:500;font-size:13.5px}
+.side-cats a img{width:28px;height:28px;border-radius:50%;object-fit:cover;background:var(--soft)}
+.side-cats a .i{margin-left:auto;color:#B9B6CF}
+.side-cats a:hover{background:var(--soft);color:var(--navy)}
+.slider{position:relative;border-radius:var(--r);overflow:hidden;height:420px;background:var(--navy)}
+.slide{position:absolute;inset:0;opacity:0;transition:opacity .7s ease;display:flex;align-items:center}
+.slide.on{opacity:1;z-index:1}
+.slide img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.slide::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,7,56,.94) 0%,rgba(15,7,56,.78) 38%,rgba(15,7,56,.05) 72%)}
+.slide.red::after{background:linear-gradient(90deg,rgba(120,10,18,.94) 0%,rgba(150,14,22,.75) 40%,rgba(0,0,0,0) 74%)}
+.slide .copy{position:relative;z-index:2;color:#fff;padding:0 48px;max-width:560px}
+.eyebrow{display:inline-flex;align-items:center;gap:6px;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.25);padding:4px 12px;border-radius:99px;font-size:12px;font-weight:700;letter-spacing:.4px;text-transform:uppercase}
+.slide h1,.slide h2{font-size:42px;line-height:1.08;margin:14px 0 10px;font-weight:800;letter-spacing:-.5px}
+.slide h1 .bn-text,.slide h2 .bn-text{display:block;font-size:46px;color:var(--amber);letter-spacing:0}
+.slide p{color:#DAD6F4;font-size:15.5px;max-width:420px}
+.cta-row{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 20px;border-radius:12px;font-weight:700;font-size:14px;transition:transform .15s,background .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.red{background:var(--red);color:#fff}
+.btn.red:hover{background:var(--red-2)}
+.btn.white{background:#fff;color:var(--navy)}
+.btn.ghost{border:1.5px solid rgba(255,255,255,.5);color:#fff}
+.btn.navy{background:var(--navy);color:#fff}
+.btn.wa{background:var(--wa);color:#063D1F}
+.price-tag{position:absolute;right:28px;bottom:28px;z-index:2;background:#fff;color:var(--navy);border-radius:16px;padding:10px 16px;box-shadow:var(--shadow-h);font-size:12px;font-weight:600}
+.price-tag b{display:block;font-size:22px;color:var(--red)}
+.sl-dots{position:absolute;left:48px;bottom:24px;z-index:3;display:flex;gap:6px}
+.sl-dots button{width:8px;height:8px;border-radius:99px;background:rgba(255,255,255,.45);transition:width .3s}
+.sl-dots button.on{width:26px;background:#fff}
+.sl-arrows{position:absolute;right:20px;top:20px;z-index:3;display:flex;gap:8px}
+.sl-arrows button{width:36px;height:36px;border-radius:50%;background:rgba(255,255,255,.18);color:#fff;display:grid;place-items:center;backdrop-filter:blur(6px)}
+.sl-arrows button:hover{background:rgba(255,255,255,.32)}
+.hero-side{display:flex;flex-direction:column;gap:16px;height:420px}
+.promo{position:relative;flex:1;border-radius:var(--r);overflow:hidden;color:#fff;display:flex;align-items:flex-end;padding:20px}
+.promo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.promo:hover img{transform:scale(1.05)}
+.promo::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(15,7,56,.9),rgba(15,7,56,.1) 70%)}
+.promo.green::after{background:linear-gradient(0deg,rgba(6,61,31,.92),rgba(6,61,31,.05) 75%)}
+.promo .c{position:relative;z-index:1}
+.promo small{font-size:11.5px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;color:var(--amber)}
+.promo h3{font-size:20px;line-height:1.15;margin:4px 0 6px}
+.promo span{font-size:13px;font-weight:600;display:inline-flex;align-items:center;gap:4px}
+
+/* ---------- Trust ---------- */
+.trust{margin-top:16px;background:#fff;border-radius:var(--r);box-shadow:var(--shadow);display:grid;grid-template-columns:repeat(5,1fr)}
+.trust div{display:flex;align-items:center;gap:12px;padding:16px 18px;position:relative}
+.trust div+div::before{content:"";position:absolute;left:0;top:18px;bottom:18px;width:1px;background:var(--line)}
+.trust .ic{width:42px;height:42px;border-radius:12px;display:grid;place-items:center;background:#EEEBFF;color:var(--navy);flex:none}
+.trust div:nth-child(2) .ic{background:#E7F8EE;color:var(--green)}
+.trust div:nth-child(3) .ic{background:#FFEDEE;color:var(--red)}
+.trust div:nth-child(4) .ic{background:#FFF4DC;color:#B76E00}
+.trust b{display:block;font-size:13.5px}
+.trust small{color:var(--muted);font-size:12px}
+
+/* ---------- Sections ---------- */
+section{margin-top:28px}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:14px}
+.sec-head h2{font-size:22px;font-weight:800;letter-spacing:-.3px;display:flex;align-items:center;gap:10px}
+.sec-head p{color:var(--muted);font-size:13px;margin-top:2px}
+.view-all{display:inline-flex;align-items:center;gap:4px;font-weight:700;color:var(--navy);font-size:13px;padding:7px 14px;border-radius:99px;background:#fff;border:1px solid var(--line);white-space:nowrap}
+.view-all:hover{border-color:var(--navy)}
+.panel{background:#fff;border-radius:var(--r);box-shadow:var(--shadow);padding:20px}
+
+/* category circles */
+.cat-row{display:grid;grid-template-columns:repeat(8,1fr);gap:18px 10px}
+.cat{display:flex;flex-direction:column;align-items:center;text-align:center;gap:8px;font-size:13px;font-weight:600}
+.cat .ring{width:92px;height:92px;border-radius:50%;padding:4px;background:linear-gradient(135deg,var(--navy),var(--red));transition:transform .2s}
+.cat .ring img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:3px solid #fff}
+.cat:hover .ring{transform:translateY(-3px) rotate(-4deg)}
+.cat small{display:block;color:var(--muted);font-weight:500;font-size:11.5px}
+
+/* flash */
+.flash{background:radial-gradient(1200px 300px at 0% 0%,#3B1FA8 0%,transparent 60%),linear-gradient(120deg,var(--navy-3),var(--navy) 55%,#4A0F3A);border-radius:18px;padding:22px;color:#fff}
+.flash .sec-head h2{font-size:24px}
+.flash .sec-head p{color:#C9C3EE}
+.flash .bolt{width:40px;height:40px;border-radius:12px;background:var(--red);display:grid;place-items:center}
+.timer{display:flex;align-items:center;gap:6px;font-weight:700}
+.timer span.lbl{color:#C9C3EE;font-weight:600;margin-right:4px;font-size:13px}
+.timer b{background:#fff;color:var(--navy);min-width:40px;height:40px;border-radius:10px;display:grid;place-items:center;font-size:17px;font-variant-numeric:tabular-nums}
+.flash .view-all{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.25);color:#fff}
+
+/* product row/grid */
+.row-scroll{display:grid;grid-auto-flow:column;grid-auto-columns:calc((100% - 5*14px)/6);gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding-bottom:2px}
+.row-scroll::-webkit-scrollbar{display:none}
+.row-scroll>*{scroll-snap-align:start}
+.grid{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+
+.card{background:#fff;border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;border:1px solid var(--line);transition:box-shadow .2s,transform .2s,border-color .2s;color:var(--ink);position:relative}
+.card:hover{box-shadow:var(--shadow-h);transform:translateY(-3px);border-color:transparent}
+.card-media{position:relative;aspect-ratio:1;background:var(--soft);overflow:hidden}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.off{position:absolute;top:10px;left:10px;background:var(--red);color:#fff;font-weight:800;font-size:12px;padding:3px 8px;border-radius:8px}
+.tag{position:absolute;top:10px;left:10px;background:var(--navy);color:#fff;font-weight:700;font-size:11px;padding:3px 8px;border-radius:8px}
+.off+.tag{top:38px}
+.wish{position:absolute;top:8px;right:8px;width:34px;height:34px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--muted);box-shadow:0 2px 8px rgba(0,0,0,.08);transition:color .15s}
+.wish:hover,.wish.on{color:var(--red)}
+.wish.on svg{fill:currentColor}
+.card-body{padding:12px 12px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.seller{display:flex;align-items:center;gap:5px;font-size:11.5px;color:var(--muted);font-weight:600}
+.seller .v{color:#1877F2}
+.card-title{font-size:13.5px;font-weight:600;line-height:1.35;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:36px}
+.rating{display:flex;align-items:center;gap:4px;font-size:12px;color:var(--muted)}
+.rating .star{color:#F5A623}
+.rating b{color:var(--ink)}
+.price{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+.price b{font-size:17px;color:var(--red);font-weight:800}
+.price s{color:#A3A0B8;font-size:12.5px}
+.meta{display:flex;align-items:center;justify-content:space-between;gap:6px;font-size:11.5px}
+.cod{background:#E7F8EE;color:var(--green);font-weight:700;padding:2px 7px;border-radius:6px}
+.eta{display:flex;align-items:center;gap:4px;color:var(--muted)}
+.add{margin-top:auto;height:38px;border-radius:10px;border:1.5px solid var(--navy);color:var(--navy);font-weight:700;font-size:13px;display:flex;align-items:center;justify-content:center;gap:6px;transition:all .15s}
+.add:hover{background:var(--navy);color:#fff}
+.stock{display:flex;flex-direction:column;gap:4px;font-size:11.5px;color:var(--muted)}
+.stock .bar{height:6px;border-radius:99px;background:#F0EEF7;overflow:hidden}
+.stock .bar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--amber),var(--red))}
+
+/* tabs */
+.tabs{display:flex;gap:6px;flex-wrap:wrap}
+.tabs button{padding:7px 14px;border-radius:99px;background:#fff;border:1px solid var(--line);font-weight:600;font-size:13px}
+.tabs button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+
+/* mosaic */
+.mosaic{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:16px}
+.banner{position:relative;border-radius:var(--r);overflow:hidden;min-height:210px;color:#fff;display:flex;align-items:flex-end;padding:22px}
+.banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.banner:hover img{transform:scale(1.04)}
+.banner::after{content:"";position:absolute;inset:0;background:linear-gradient(20deg,rgba(15,7,56,.88) 10%,rgba(15,7,56,0) 65%)}
+.banner.r::after{background:linear-gradient(20deg,rgba(130,12,20,.9) 10%,rgba(130,12,20,0) 65%)}
+.banner.g::after{background:linear-gradient(20deg,rgba(6,61,31,.9) 10%,rgba(6,61,31,0) 65%)}
+.banner .c{position:relative;z-index:1}
+.banner h3{font-size:24px;line-height:1.1;margin:6px 0}
+.banner small{font-weight:700;font-size:12px;text-transform:uppercase;letter-spacing:.6px;color:var(--amber)}
+
+/* showcase */
+.showcase{display:grid;grid-template-columns:280px 1fr;gap:16px}
+.show-banner{position:relative;border-radius:var(--r);overflow:hidden;color:#fff;padding:24px;display:flex;flex-direction:column;justify-content:flex-end;min-height:100%}
+.show-banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.show-banner::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(15,7,56,.97) 32%,rgba(15,7,56,.6) 62%,rgba(15,7,56,.1) 90%)}
+.show-banner>*:not(img){position:relative;z-index:1}
+.show-banner h3{font-size:26px;line-height:1.1;margin:8px 0}
+.show-banner p{color:#D8D4F2;font-size:13.5px;margin-bottom:16px}
+.subcats{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-bottom:14px}
+.subcat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px;display:flex;align-items:center;gap:10px;font-size:13px;font-weight:600}
+.subcat img{width:38px;height:38px;border-radius:10px;object-fit:cover}
+.subcat small{display:block;color:var(--muted);font-weight:500;font-size:11.5px}
+.subcat:hover{border-color:var(--navy)}
+.showcase .row-scroll{grid-auto-columns:calc((100% - 4*14px)/5)}
+
+/* live orders */
+.live{background:#fff;border-radius:var(--r);box-shadow:var(--shadow);padding:14px 0;overflow:hidden;position:relative}
+.live-head{display:flex;align-items:center;gap:8px;padding:0 18px 10px;font-weight:700}
+.dot{width:9px;height:9px;border-radius:50%;background:#22C55E;box-shadow:0 0 0 0 rgba(34,197,94,.6);animation:pulse 1.6s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 9px rgba(34,197,94,0)}100%{box-shadow:0 0 0 0 rgba(34,197,94,0)}}
+.ticker{display:flex;gap:12px;width:max-content;animation:tick 60s linear infinite;padding-left:18px}
+.live:hover .ticker{animation-play-state:paused}
+@keyframes tick{to{transform:translateX(-50%)}}
+.lo{display:flex;align-items:center;gap:10px;background:var(--soft);border:1px solid var(--line);border-radius:12px;padding:8px 14px 8px 8px;font-size:12.5px;white-space:nowrap}
+.lo img{width:40px;height:40px;border-radius:8px;object-fit:cover}
+.lo b{display:block;font-size:12.5px}
+.lo small{color:var(--muted)}
+
+/* stores (marketplace) */
+.stores{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}
+.store{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden;text-align:center;padding-bottom:14px}
+.store .cover{height:58px}
+.store .lg{width:58px;height:58px;border-radius:16px;margin:-29px auto 8px;display:grid;place-items:center;font-weight:800;font-size:18px;color:#fff;border:3px solid #fff;box-shadow:var(--shadow)}
+.store b{display:flex;align-items:center;justify-content:center;gap:4px;font-size:13.5px}
+.store small{display:block;color:var(--muted);font-size:12px;margin:2px 0 10px}
+.store .btn{height:34px;font-size:12.5px;padding:0 14px}
+.mp-badge{font-size:10.5px;font-weight:800;letter-spacing:.5px;background:#FFF4DC;color:#9A5B00;padding:3px 8px;border-radius:99px;text-transform:uppercase}
+
+/* brands */
+.brands{display:grid;grid-template-columns:repeat(8,1fr);gap:12px}
+.brands a{background:#fff;border:1px solid var(--line);border-radius:12px;height:64px;display:grid;place-items:center;font-weight:800;font-size:17px;color:#8E8AA8;letter-spacing:.5px;transition:all .2s}
+.brands a:hover{color:var(--navy);border-color:var(--navy)}
+
+/* order band */
+.order-band{display:grid;grid-template-columns:1.3fr 1fr;gap:16px}
+.ob{border-radius:18px;padding:28px;position:relative;overflow:hidden}
+.ob.main{background:linear-gradient(120deg,var(--navy),var(--navy-2));color:#fff}
+.ob.main::before{content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;background:rgba(228,37,44,.35);filter:blur(10px)}
+.ob h3{font-size:26px;line-height:1.15;position:relative}
+.ob h3 .bn-text{display:block;color:var(--amber)}
+.ob p{color:#D3CEF2;margin:8px 0 18px;position:relative;max-width:440px}
+.ob .cta-row{position:relative}
+.btn.msg{background:linear-gradient(135deg,#0084FF,#A033FF);color:#fff}
+.ob.news{background:#fff;box-shadow:var(--shadow)}
+.ob.news h3{font-size:21px}
+.ob.news p{color:var(--muted)}
+.news-form{display:flex;gap:8px}
+.news-form input{flex:1;height:46px;border:1.5px solid var(--line);border-radius:12px;padding:0 14px;outline:0;min-width:0}
+.news-form input:focus{border-color:var(--navy)}
+.perks{display:flex;gap:14px;margin-top:14px;color:var(--muted);font-size:12.5px;flex-wrap:wrap}
+.perks span{display:flex;align-items:center;gap:5px}
+
+/* seller CTA */
+.seller-cta{background:linear-gradient(120deg,#FFF4DC,#FFE6E7);border-radius:18px;padding:28px;display:grid;grid-template-columns:1fr auto;gap:20px;align-items:center}
+.seller-cta h3{font-size:24px}
+.steps{display:flex;gap:24px;margin-top:12px;flex-wrap:wrap}
+.steps div{display:flex;align-items:center;gap:8px;font-weight:600;font-size:13px}
+.steps i{width:26px;height:26px;border-radius:50%;background:var(--navy);color:#fff;display:grid;place-items:center;font-style:normal;font-size:12px}
+
+/* SEO + FAQ */
+.seo{display:grid;grid-template-columns:1.2fr 1fr;gap:28px}
+.seo h2{font-size:19px;margin-bottom:8px}
+.seo p{color:var(--muted);font-size:13.5px;margin-bottom:10px}
+details{border-bottom:1px solid var(--line);padding:12px 0}
+details summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:10px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";font-size:20px;color:var(--navy);font-weight:500}
+details[open] summary::after{content:"–"}
+details p{margin:8px 0 0}
+
+/* footer */
+footer{margin-top:40px;background:var(--navy-3);color:#BDB8DE;font-size:13.5px}
+.f-top{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr 1.3fr;gap:30px;padding:44px 0 30px}
+footer h4{color:#fff;font-size:14.5px;margin-bottom:12px}
+footer a{display:block;padding:3px 0}
+footer a:hover{color:#fff}
+footer .logo .word{color:#fff}
+footer .logo small{color:#8F89BF}
+.f-contact{margin-top:14px;display:flex;flex-direction:column;gap:8px}
+.f-contact div{display:flex;gap:8px;align-items:flex-start}
+.socials{display:flex;gap:8px;margin-top:14px}
+.socials a{width:36px;height:36px;border-radius:10px;background:rgba(255,255,255,.08);display:grid;place-items:center}
+.socials a:hover{background:var(--red)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips span{background:#fff;color:var(--navy);font-weight:800;font-size:11.5px;padding:6px 10px;border-radius:8px}
+.chips span.bk{color:#E2136E}.chips span.ng{color:#EC1C24}.chips span.rk{color:#8C3494}
+.f-bottom{border-top:1px solid rgba(255,255,255,.08);padding:16px 0;display:flex;justify-content:space-between;gap:12px;font-size:12.5px;flex-wrap:wrap}
+
+/* floating */
+.fab-wa{position:fixed;right:20px;bottom:24px;z-index:70;width:56px;height:56px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 8px 24px rgba(37,211,102,.45)}
+.fab-wa svg{width:28px;height:28px}
+.toast{position:fixed;left:50%;bottom:28px;transform:translate(-50%,120px);background:var(--ink);color:#fff;padding:12px 18px;border-radius:12px;font-weight:600;z-index:90;display:flex;gap:8px;align-items:center;transition:transform .3s;box-shadow:var(--shadow-h)}
+.toast.show{transform:translate(-50%,0)}
+.bottom-nav{display:none}
+
+/* demo controls */
+.demo{position:fixed;left:16px;bottom:16px;z-index:80;background:#fff;border-radius:14px;box-shadow:0 12px 40px rgba(21,18,46,.22);width:260px;font-size:12.5px;border:1px solid var(--line)}
+.demo-h{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;font-weight:800;font-size:11.5px;letter-spacing:.6px;color:var(--navy);cursor:pointer}
+.demo-b{padding:0 14px 14px;display:flex;flex-direction:column;gap:10px}
+.demo.min .demo-b{display:none}
+.sw{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.sw small{display:block;color:var(--muted);font-size:11px}
+.toggle{width:40px;height:22px;border-radius:99px;background:#D6D4E4;position:relative;flex:none;transition:background .2s}
+.toggle::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:left .2s}
+.toggle.on{background:var(--green)}
+.toggle.on::after{left:21px}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1180px){
+  .hero{grid-template-columns:220px 1fr}
+  .hero-side{grid-column:1/-1;flex-direction:row;height:170px}
+  .allcats>button{width:220px}
+  .grid{grid-template-columns:repeat(4,1fr)}
+  .row-scroll{grid-auto-columns:calc((100% - 3*14px)/4)}
+  .showcase .row-scroll{grid-auto-columns:calc((100% - 2*14px)/3)}
+  .cat-row{grid-template-columns:repeat(8,1fr)}
+  .cat .ring{width:78px;height:78px}
+  .stores{grid-template-columns:repeat(3,1fr)}
+  .brands{grid-template-columns:repeat(4,1fr)}
+  .subcats{grid-template-columns:repeat(3,1fr)}
+  .ha .t{display:none}
+  .trust{grid-template-columns:repeat(3,1fr)}
+  .trust div:nth-child(n+4){display:none}
+  .f-top{grid-template-columns:1fr 1fr 1fr}
+}
+@media (max-width:900px){
+  .topbar .l .hide-m{display:none}
+  .hero{grid-template-columns:1fr}
+  .side-cats{display:none}
+  .slider{height:340px}
+  .slide h1,.slide h2{font-size:32px}
+  .slide h1 .bn-text,.slide h2 .bn-text{font-size:34px}
+  .allcats>button{width:auto}
+  .allcats>button span,.allcats>button .i:last-child{display:none}
+  .nav-right{display:none}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .row-scroll{grid-auto-columns:calc((100% - 2*14px)/3)}
+  .mosaic{grid-template-columns:1fr 1fr}
+  .mosaic .banner:first-child{grid-column:1/-1}
+  .showcase{grid-template-columns:1fr}
+  .show-banner{min-height:200px}
+  .order-band,.seo{grid-template-columns:1fr}
+  .cat-row{grid-template-columns:repeat(8,96px);overflow-x:auto;scrollbar-width:none;padding-bottom:4px}
+  .seller-cta{grid-template-columns:1fr}
+}
+@media (max-width:640px){
+  body{padding-bottom:66px;font-size:13.5px}
+  .topbar .wrap{justify-content:center}
+  .topbar .r>*:not(.lang){display:none}
+  .topbar .l{display:none}
+  .topbar .wrap{justify-content:space-between}
+  .topbar .mobile-note{display:block!important}
+  .head-main .wrap{grid-template-columns:auto 1fr;height:auto;padding:10px 0;gap:10px 12px}
+  .head-actions{justify-self:end}
+  .ha.wa,.ha.acc,.ha.wish-h{display:none}
+  .search{grid-column:1/-1;grid-row:2}
+  .search form{height:42px}
+  .search select,.trending{display:none}
+  .search button span{display:none}
+  .search button{padding:0 16px}
+  .logo .word{font-size:22px}
+  .logo .word svg{width:21px;height:20px}
+  .head-nav .wrap{height:44px;gap:10px}
+  .allcats>button{height:44px;padding:0 12px}
+  .hero{margin-top:12px;gap:12px}
+  .slider{height:300px}
+  .slide .copy{padding:0 22px}
+  .slide h1,.slide h2{font-size:25px}
+  .slide h1 .bn-text,.slide h2 .bn-text{font-size:27px}
+  .slide p{font-size:13.5px}
+  .slide::after{background:linear-gradient(90deg,rgba(15,7,56,.92),rgba(15,7,56,.6))}
+  .slide.red::after{background:linear-gradient(90deg,rgba(120,10,18,.92),rgba(120,10,18,.55))}
+  .price-tag,.sl-arrows{display:none}
+  .sl-dots{left:22px}
+  .hero-side{height:130px;gap:12px}
+  .promo{padding:14px}
+  .promo h3{font-size:15px}
+  .promo span{display:none}
+  .trust{grid-template-columns:1fr 1fr 1fr;border-radius:12px}
+  .trust div{flex-direction:column;text-align:center;gap:6px;padding:12px 6px}
+  .trust small{display:none}
+  .trust b{font-size:11.5px}
+  .trust .ic{width:36px;height:36px}
+  section{margin-top:22px}
+  .sec-head h2{font-size:18px}
+  .sec-head p{display:none}
+  .panel{padding:14px}
+  .cat-row{grid-template-columns:repeat(16,76px);gap:12px 6px}
+  .cat .ring{width:64px;height:64px}
+  .cat{font-size:11.5px}
+  .cat small{display:none}
+  .flash{padding:16px;border-radius:14px}
+  .flash .sec-head{flex-direction:column;align-items:flex-start}
+  .timer b{min-width:34px;height:34px;font-size:15px}
+  .grid{grid-template-columns:repeat(2,1fr);gap:10px}
+  .row-scroll,.showcase .row-scroll{grid-auto-columns:46%;gap:10px}
+  .card-body{padding:10px}
+  .add{height:36px}
+  .eta{display:none}
+  .mosaic{grid-template-columns:1fr;gap:12px}
+  .mosaic .banner:first-child{grid-column:auto}
+  .banner{min-height:160px}
+  .subcats{grid-template-columns:repeat(2,1fr)}
+  .stores{grid-template-columns:repeat(2,1fr)}
+  .brands{grid-template-columns:repeat(3,1fr)}
+  .ob{padding:22px}
+  .ob h3{font-size:21px}
+  .tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;max-width:100%}
+  .best-head>*{max-width:100%}
+  .tabs button{white-space:nowrap}
+  .best-head{flex-direction:column;align-items:flex-start}
+  .f-top{grid-template-columns:1fr 1fr;gap:22px}
+  .f-top>div:first-child{grid-column:1/-1}
+  .bottom-nav{display:grid;grid-template-columns:repeat(5,1fr);position:fixed;left:0;right:0;bottom:0;z-index:75;background:#fff;border-top:1px solid var(--line);height:62px;box-shadow:0 -4px 16px rgba(21,18,46,.06)}
+  .bottom-nav a{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:11px;font-weight:600;color:var(--muted);position:relative}
+  .bottom-nav a.on{color:var(--navy)}
+  .bottom-nav .count{position:absolute;top:6px;left:calc(50% + 4px);background:var(--red);color:#fff;font-size:10px;min-width:16px;height:16px;border-radius:99px;display:grid;place-items:center;font-weight:700}
+  .fab-wa{bottom:78px;right:14px;width:50px;height:50px}
+  .demo{left:10px;bottom:74px;width:220px}
+  .toast{bottom:80px}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><circle cx="8" cy="21" r="1"/><circle cx="19" cy="21" r="1"/><path d="M2.05 2.05h2l2.66 12.42a2 2 0 0 0 2 1.58h9.78a2 2 0 0 0 1.95-1.57l1.65-7.43H5.12"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-return" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol>
+  <symbol id="i-headset" viewBox="0 0 24 24"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></symbol>
+  <symbol id="i-cash" viewBox="0 0 24 24"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></symbol>
+  <symbol id="i-zap" viewBox="0 0 24 24"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8"/><path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24"><path d="m2 7 4.41-4.41A2 2 0 0 1 7.83 2h8.34a2 2 0 0 1 1.42.59L22 7"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/><path d="M15 22v-4a2 2 0 0 0-2-2h-2a2 2 0 0 0-2 2v4"/><path d="M2 7h20"/><path d="M22 7v3a2 2 0 0 1-2 2 2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 16 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 12 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 8 12a2.7 2.7 0 0 1-1.59-.63.7.7 0 0 0-.82 0A2.7 2.7 0 0 1 4 12a2 2 0 0 1-2-2V7"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m9 12 2 2 4-4"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></symbol>
+  <symbol id="i-flame" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13"/><path d="M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5A4.8 8 0 0 1 12 8a4.8 8 0 0 1 4.5-5 2.5 2.5 0 0 1 0 5"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+  <symbol id="i-send" viewBox="0 0 24 24"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></symbol>
+  <symbol id="i-yt" viewBox="0 0 24 24"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect width="20" height="20" x="2" y="2" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></symbol>
+  <symbol id="i-star" viewBox="0 0 24 24"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.66 15l-1.3 4.76 4.88-1.28A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.18-1.14l-.3-.18-2.9.76.78-2.83-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.14c-.25-.12-1.47-.72-1.7-.8-.22-.09-.39-.13-.55.12-.16.25-.63.8-.78.96-.14.17-.29.19-.53.07a6.7 6.7 0 0 1-3.34-2.92c-.25-.43.25-.4.72-1.34.08-.16.04-.3-.02-.42l-.76-1.83c-.2-.48-.4-.41-.55-.42h-.47a.9.9 0 0 0-.66.31 2.77 2.77 0 0 0-.86 2.06 4.8 4.8 0 0 0 1 2.55 11 11 0 0 0 4.21 3.72c1.57.68 2.18.74 2.97.62.48-.07 1.47-.6 1.68-1.18.2-.58.2-1.08.14-1.18-.06-.1-.22-.17-.47-.29Z"/></symbol>
+</svg>
+
+<!-- ================= HEADER ================= -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="l">
+      <a href="#" class="pill"><svg class="i xs"><use href="#i-pin"/></svg> <span data-bn="ডেলিভারি: <b>ঢাকা</b>">Deliver to <b>Dhaka</b></span> <svg class="i xs"><use href="#i-down"/></svg></a>
+      <span class="hide-m hl" data-bn="ঢাকায় ৳১,৫০০+ অর্ডারে ফ্রি ডেলিভারি">Free delivery in Dhaka on orders over ৳1,500</span>
+    </div>
+    <span class="mobile-note hl" style="display:none" data-bn="সারা দেশে ক্যাশ অন ডেলিভারি">Cash on delivery all over BD</span>
+    <div class="r">
+      <a href="#" class="mp-only sell" data-bn="পিকাডোরে বিক্রি করুন">Sell on Peakador</a>
+      <a href="#" data-bn="অর্ডার ট্র্যাক করুন">Track Order</a>
+      <a href="tel:+8801740660404" class="pill"><svg class="i xs"><use href="#i-phone"/></svg> 01740-660404</a>
+      <div class="lang" role="group" aria-label="Language"><button class="on" data-lang="en">EN</button><button data-lang="bn">বাংলা</button></div>
+    </div>
+  </div>
+</div>
+
+<header class="site-head" id="head">
+  <div class="head-main">
+    <div class="wrap">
+      <a href="#" class="logo" aria-label="Peakador home">
+        <span class="word">PE<svg viewBox="0 0 26 24" aria-hidden="true"><path d="M13 1 25.5 23H.5Z" fill="#E4252C"/><path d="M13 11.5 18.2 20.6H7.8Z" fill="#fff"/></svg>KADOR</span>
+        <small>EVERYDAY ESSENTIALS</small>
+      </a>
+      <div class="search">
+        <form onsubmit="return false" role="search">
+          <select aria-label="Category"><option>All Categories</option><option>Kitchen & Cooking</option><option>Home Appliances</option><option>Gadgets</option><option>Islamic Corner</option><option>Stationery</option></select>
+          <input type="search" placeholder="Search for kettle, air fryer, tasbih, earbuds…" aria-label="Search products" data-bn-ph="পণ্য খুঁজুন… কেটলি, এয়ার ফ্রায়ার, তসবিহ">
+          <button type="submit"><svg class="i"><use href="#i-search"/></svg><span data-bn="খুঁজুন">Search</span></button>
+        </form>
+        <div class="trending"><span data-bn="জনপ্রিয়:">Trending:</span><a href="#">Electric kettle</a><a href="#">Room heater</a><a href="#">Air fryer</a><a href="#">Jaynamaz</a><a href="#">Earbuds</a><a href="#">Blanket</a></div>
+      </div>
+      <div class="head-actions">
+        <a href="#" class="ha wa"><svg class="i fill"><use href="#i-wa"/></svg><span class="t"><small data-bn="হোয়াটসঅ্যাপে">Order via</small><b>WhatsApp</b></span></a>
+        <a href="#" class="ha acc"><svg class="i"><use href="#i-user"/></svg><span class="t"><small data-bn="স্বাগতম">Hello, Sign in</small><b data-bn="অ্যাকাউন্ট">Account</b></span></a>
+        <a href="#" class="ha wish-h" aria-label="Wishlist"><svg class="i"><use href="#i-heart"/></svg><span class="count" id="wishCount">0</span></a>
+        <a href="#" class="ha cart" aria-label="Cart"><span class="ico"><svg class="i"><use href="#i-cart"/></svg></span><span class="count" id="cartCount">0</span><span class="t"><small data-bn="কার্ট">My Cart</small><b id="cartTotal">৳0</b></span></a>
+      </div>
+    </div>
+  </div>
+  <nav class="head-nav" aria-label="Main">
+    <div class="wrap">
+      <div class="allcats">
+        <button aria-haspopup="true"><svg class="i"><use href="#i-menu"/></svg><span data-bn="সব ক্যাটাগরি">All Categories</span><svg class="i sm"><use href="#i-down"/></svg></button>
+        <div class="mega" id="mega"></div>
+      </div>
+      <div class="navlinks">
+        <a href="#flash" class="hot"><svg class="i sm"><use href="#i-zap"/></svg><span data-bn="ফ্ল্যাশ সেল">Flash Sale</span></a>
+        <a href="#best" data-bn="বেস্ট সেলার">Best Sellers</a>
+        <a href="#" data-bn="নতুন পণ্য">New Arrivals</a>
+        <a href="#kitchen" data-bn="কিচেন ও হোম">Kitchen & Home</a>
+        <a href="#" data-bn="গ্যাজেট">Gadgets</a>
+        <a href="#" data-bn="শীতের কালেকশন">Winter Collection</a>
+        <a href="#" data-bn="ইসলামিক কর্নার">Islamic Corner</a>
+        <a href="#stores" class="mp-only"><svg class="i sm"><use href="#i-store"/></svg><span data-bn="স্টোর">Stores</span></a>
+      </div>
+      <div class="nav-right">
+        <a href="#" class="combo"><svg class="i sm"><use href="#i-gift"/></svg><span data-bn="কম্বো অফার">Combo Offers</span></a>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main class="wrap">
+
+  <!-- ================= HERO ================= -->
+  <div class="hero">
+    <aside class="side-cats" id="sideCats" aria-label="Categories"></aside>
+
+    <div class="slider" id="slider">
+      <div class="slide on">
+        <img src="https://images.unsplash.com/photo-1600369672770-985fd30004eb?w=1200&h=700&fit=crop&auto=format&q=75" alt="Folded warm winter blankets">
+        <div class="copy">
+          <span class="eyebrow"><svg class="i xs"><use href="#i-flame"/></svg> Winter Campaign</span>
+          <h1><span class="bn-text">শীতের সেরা অফার</span>Stay warm, save up to 40%</h1>
+          <p>Room heaters, blankets, kettles &amp; geysers. Delivered to your door, pay cash on delivery.</p>
+          <div class="cta-row"><a href="#flash" class="btn red" data-bn="এখনই কিনুন">Shop the sale</a><a href="#" class="btn ghost" data-bn="সব দেখুন">View collection</a></div>
+        </div>
+        <div class="price-tag">Room heaters from<b>৳2,990</b></div>
+      </div>
+      <div class="slide">
+        <img src="https://images.unsplash.com/photo-1600489000022-c2086d79f9d4?w=1200&h=700&fit=crop&auto=format&q=75" alt="Modern kitchen interior">
+        <div class="copy">
+          <span class="eyebrow">Kitchen Week</span>
+          <h2><span class="bn-text">রান্না হোক সহজ</span>Upgrade your kitchen</h2>
+          <p>Air fryers, blenders, cookware &amp; storage, all in one place. Prices start at ৳550.</p>
+          <div class="cta-row"><a href="#kitchen" class="btn white" data-bn="কিচেন দেখুন">Explore kitchen</a></div>
+        </div>
+        <div class="price-tag">Air fryer 4.5L<b>৳6,490</b></div>
+      </div>
+      <div class="slide red">
+        <img src="https://images.unsplash.com/photo-1656543802898-41c8c46683a7?w=1200&h=700&fit=crop&auto=format&q=75" alt="Delivery parcel box">
+        <div class="copy">
+          <span class="eyebrow">64 districts · Cash on delivery</span>
+          <h2><span class="bn-text">প্রয়োজন আপনার, আয়োজন আমাদের</span>Open the box, then pay</h2>
+          <p>Check your parcel in front of the rider, then pay. 7-day easy returns on every order.</p>
+          <div class="cta-row"><a href="#" class="btn white" data-bn="কীভাবে কাজ করে">How it works</a></div>
+        </div>
+      </div>
+      <div class="sl-arrows"><button aria-label="Previous slide" data-dir="-1"><svg class="i"><use href="#i-left"/></svg></button><button aria-label="Next slide" data-dir="1"><svg class="i"><use href="#i-right"/></svg></button></div>
+      <div class="sl-dots" id="dots"></div>
+    </div>
+
+    <div class="hero-side">
+      <a href="#" class="promo">
+        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&h=400&fit=crop&auto=format&q=75" alt="Wireless headphones">
+        <div class="c"><small>Smart Gadgets</small><h3>Earbuds, watches &amp; more from ৳499</h3><span>Shop now <svg class="i xs"><use href="#i-right"/></svg></span></div>
+      </a>
+      <a href="#" class="promo green">
+        <img src="https://images.unsplash.com/photo-1591624298055-3cfb0aa676c5?w=600&h=400&fit=crop&auto=format&q=75" alt="Prayer mat">
+        <div class="c"><small>Islamic Corner</small><h3>Jaynamaz, tasbih, attar &amp; dates</h3><span>Explore <svg class="i xs"><use href="#i-right"/></svg></span></div>
+      </a>
+    </div>
+  </div>
+
+  <!-- ================= TRUST ================= -->
+  <div class="trust">
+    <div><span class="ic"><svg class="i"><use href="#i-truck"/></svg></span><span><b data-bn="সারা দেশে ডেলিভারি">Nationwide delivery</b><small data-bn="ঢাকায় ২৪ ঘণ্টা, বাইরে ২–৩ দিন">Dhaka 24h · Outside 2–3 days</small></span></div>
+    <div><span class="ic"><svg class="i"><use href="#i-cash"/></svg></span><span><b data-bn="ক্যাশ অন ডেলিভারি">Cash on delivery</b><small data-bn="পণ্য দেখে টাকা দিন">Check first, then pay</small></span></div>
+    <div><span class="ic"><svg class="i"><use href="#i-return"/></svg></span><span><b data-bn="৭ দিনে রিটার্ন">7-day easy return</b><small data-bn="ঝামেলামুক্ত রিফান্ড">Hassle-free refunds</small></span></div>
+    <div><span class="ic"><svg class="i"><use href="#i-shield"/></svg></span><span><b data-bn="১০০% অরিজিনাল">100% original</b><small data-bn="যাচাই করা পণ্য">Quality-checked products</small></span></div>
+    <div><span class="ic"><svg class="i"><use href="#i-headset"/></svg></span><span><b data-bn="২৪/৭ সাপোর্ট">24/7 support</b><small>01740-660404</small></span></div>
+  </div>
+
+  <!-- ================= CATEGORIES ================= -->
+  <section aria-labelledby="h-cats">
+    <div class="sec-head"><div><h2 id="h-cats" data-bn="ক্যাটাগরি অনুযায়ী কিনুন">Shop by category</h2><p data-bn="আপনার প্রতিদিনের সবকিছু, এক জায়গায়">Everything you need every day, in one place</p></div><a href="#" class="view-all"><span data-bn="সব দেখুন">All categories</span> <svg class="i xs"><use href="#i-right"/></svg></a></div>
+    <div class="panel"><div class="cat-row" id="catRow"></div></div>
+  </section>
+
+  <!-- ================= FLASH SALE ================= -->
+  <section id="flash" aria-labelledby="h-flash">
+    <div class="flash">
+      <div class="sec-head">
+        <div style="display:flex;gap:12px;align-items:center"><span class="bolt"><svg class="i"><use href="#i-zap"/></svg></span><div><h2 id="h-flash" data-bn="ফ্ল্যাশ সেল">Flash Sale</h2><p data-bn="সীমিত স্টক, শেষ হওয়ার আগেই নিন">Limited stock, grab it before it's gone</p></div></div>
+        <div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap">
+          <div class="timer" aria-live="off"><span class="lbl" data-bn="শেষ হবে">Ends in</span><b id="tH">00</b>:<b id="tM">00</b>:<b id="tS">00</b></div>
+          <a href="#" class="view-all"><span data-bn="সব দেখুন">View all</span> <svg class="i xs"><use href="#i-right"/></svg></a>
+        </div>
+      </div>
+      <div class="row-scroll" id="flashRow"></div>
+    </div>
+  </section>
+
+  <!-- ================= MOSAIC ================= -->
+  <section aria-label="Promotions">
+    <div class="mosaic">
+      <a href="#" class="banner">
+        <img src="https://images.unsplash.com/photo-1631679706909-1844bbd07221?w=900&h=420&fit=crop&auto=format&q=75" alt="Cozy living room">
+        <div class="c"><small>Home Makeover</small><h3>Décor, lighting &amp; storage<br>up to 30% off</h3><span class="btn white" style="height:36px;font-size:13px;margin-top:6px">Shop home</span></div>
+      </a>
+      <a href="#" class="banner r">
+        <img src="https://images.unsplash.com/photo-1547186577-a3f4fa07c2ef?w=600&h=420&fit=crop&auto=format&q=75" alt="Room heater">
+        <div class="c"><small>Beat the cold</small><h3>Heaters &amp; geysers</h3></div>
+      </a>
+      <a href="#" class="banner g">
+        <img src="https://images.unsplash.com/photo-1691657917109-c6e027eac44a?w=600&h=420&fit=crop&auto=format&q=75" alt="Dates">
+        <div class="c"><small>Pantry</small><h3>Honey, dates &amp; spices</h3></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ================= BEST SELLERS ================= -->
+  <section id="best" aria-labelledby="h-best">
+    <div class="sec-head best-head">
+      <div><h2 id="h-best" data-bn="বেস্ট সেলার">Best Sellers</h2><p data-bn="গ্রাহকদের সবচেয়ে পছন্দের পণ্য">What customers order most this week</p></div>
+      <div class="tabs" id="tabs">
+        <button class="on" data-f="all" data-bn="সব">All</button>
+        <button data-f="kitchen" data-bn="কিচেন">Kitchen</button>
+        <button data-f="home" data-bn="হোম">Home</button>
+        <button data-f="gadgets" data-bn="গ্যাজেট">Gadgets</button>
+        <button data-f="lifestyle" data-bn="লাইফস্টাইল">Lifestyle</button>
+        <button data-f="islamic" data-bn="ইসলামিক">Islamic</button>
+      </div>
+    </div>
+    <div class="grid" id="bestGrid"></div>
+  </section>
+
+  <!-- ================= LIVE ORDERS ================= -->
+  <section aria-label="Recently ordered">
+    <div class="live">
+      <div class="live-head"><span class="dot"></span><span data-bn="এইমাত্র অর্ডার হয়েছে">Recently ordered across Bangladesh</span></div>
+      <div class="ticker" id="ticker"></div>
+    </div>
+  </section>
+
+  <!-- ================= CATEGORY SHOWCASE ================= -->
+  <section id="kitchen" aria-labelledby="h-kitchen">
+    <div class="sec-head"><div><h2 id="h-kitchen" data-bn="কিচেন ও ডাইনিং">Kitchen &amp; Dining</h2><p>Cook, serve and store, smarter</p></div><a href="#" class="view-all"><span data-bn="সব দেখুন">View all</span> <svg class="i xs"><use href="#i-right"/></svg></a></div>
+    <div class="showcase">
+      <a href="#" class="show-banner">
+        <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?w=600&h=800&fit=crop&auto=format&q=75" alt="Bright kitchen">
+        <span class="eyebrow" style="align-self:flex-start">Kitchen Week</span>
+        <h3>Everything for your kitchen</h3>
+        <p>500+ items for everyday cooking, from ৳150</p>
+        <span class="btn red" style="align-self:flex-start">Shop kitchen</span>
+      </a>
+      <div>
+        <div class="subcats" id="subcats"></div>
+        <div class="row-scroll" id="kitchenRow"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STORES (MULTI-VENDOR, HIDDEN INITIALLY) ================= -->
+  <section id="stores" class="mp-only" aria-labelledby="h-stores">
+    <div class="sec-head"><div><h2 id="h-stores"><span data-bn="জনপ্রিয় স্টোর">Top Stores</span> <span class="mp-badge">Marketplace</span></h2><p>Verified sellers on Peakador</p></div><a href="#" class="view-all">All stores <svg class="i xs"><use href="#i-right"/></svg></a></div>
+    <div class="stores" id="storeGrid"></div>
+  </section>
+
+  <!-- ================= GADGETS ROW ================= -->
+  <section aria-labelledby="h-gad">
+    <div class="sec-head"><div><h2 id="h-gad" data-bn="স্মার্ট গ্যাজেট">Smart Gadgets</h2><p>Audio, wearables &amp; accessories</p></div><a href="#" class="view-all"><span data-bn="সব দেখুন">View all</span> <svg class="i xs"><use href="#i-right"/></svg></a></div>
+    <div class="row-scroll" id="gadgetRow"></div>
+  </section>
+
+  <!-- ================= BRANDS ================= -->
+  <section aria-labelledby="h-brands">
+    <div class="sec-head"><div><h2 id="h-brands" data-bn="জনপ্রিয় ব্র্যান্ড">Popular Brands</h2><p>Sample brand slots. Replace with the brands Peakador stocks</p></div></div>
+    <div class="brands"><a href="#">MIYAKO</a><a href="#">WALTON</a><a href="#">RFL</a><a href="#">VISION</a><a href="#">KIAM</a><a href="#">XIAOMI</a><a href="#">NOVA</a><a href="#">JAMUNA</a></div>
+  </section>
+
+  <!-- ================= ORDER ON WHATSAPP / NEWSLETTER ================= -->
+  <section aria-label="Order and subscribe">
+    <div class="order-band">
+      <div class="ob main">
+        <h3><span class="bn-text">১ মিনিটেই অর্ডার করুন</span>Order on WhatsApp or Messenger</h3>
+        <p>Not sure what to pick? Send us a photo or product name and our team will confirm price, stock and delivery time right away.</p>
+        <div class="cta-row">
+          <a href="#" class="btn wa"><svg class="i fill"><use href="#i-wa"/></svg> WhatsApp</a>
+          <a href="#" class="btn msg"><svg class="i"><use href="#i-chat"/></svg> Messenger</a>
+          <a href="tel:+8801740660404" class="btn ghost"><svg class="i"><use href="#i-phone"/></svg> 01740-660404</a>
+        </div>
+      </div>
+      <div class="ob news">
+        <h3 data-bn="অফার মিস করবেন না">Never miss a deal</h3>
+        <p>Get flash-sale alerts and member-only coupons. No spam, unsubscribe anytime.</p>
+        <form class="news-form" onsubmit="toast('Subscribed! Watch your inbox for deals.');this.reset();return false"><input type="email" required placeholder="Your email or phone" aria-label="Email"><button class="btn navy"><svg class="i sm"><use href="#i-send"/></svg> <span data-bn="সাবস্ক্রাইব">Subscribe</span></button></form>
+        <div class="perks"><span><svg class="i xs"><use href="#i-gift"/></svg> ৳100 off first order</span><span><svg class="i xs"><use href="#i-zap"/></svg> Early flash-sale access</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SELLER CTA (MULTI-VENDOR, HIDDEN INITIALLY) ================= -->
+  <section class="mp-only" aria-label="Sell on Peakador">
+    <div class="seller-cta">
+      <div>
+        <span class="mp-badge">For sellers</span>
+        <h3 style="margin-top:8px">Grow your business with Peakador</h3>
+        <p style="color:var(--muted)">Reach customers in all 64 districts. We handle delivery and cash collection.</p>
+        <div class="steps"><div><i>1</i>Register your shop</div><div><i>2</i>List your products</div><div><i>3</i>Start receiving orders</div></div>
+      </div>
+      <a href="#" class="btn navy"><svg class="i"><use href="#i-store"/></svg> Become a seller</a>
+    </div>
+  </section>
+
+  <!-- ================= SEO + FAQ ================= -->
+  <section aria-labelledby="h-seo">
+    <div class="panel seo">
+      <div>
+        <h2 id="h-seo">Online shopping in Bangladesh for everyday essentials</h2>
+        <p>Peakador is a Dhaka-based online shop for the things you use every day: kitchenware and cookware, home appliances, cleaning and laundry essentials, tableware, gadgets, stationery, Islamic items, beauty, baby care and more. Every product is quality-checked before it ships.</p>
+        <p>Order online, on WhatsApp or on Messenger and pay with cash on delivery, bKash, Nagad or card. We deliver inside Dhaka within 24 hours and to all 64 districts in 2–3 days, with a 7-day easy return policy.</p>
+      </div>
+      <div>
+        <h2>Frequently asked questions</h2>
+        <details open><summary>Do you offer cash on delivery?</summary><p>Yes. Cash on delivery is available all over Bangladesh. You can check your parcel in front of the delivery rider before paying.</p></details>
+        <details><summary>How long does delivery take?</summary><p>Inside Dhaka: within 24 hours. Outside Dhaka: 2–3 working days through our courier partners.</p></details>
+        <details><summary>What is your return policy?</summary><p>Unused items in original packaging can be returned within 7 days. Refunds are processed within 7 working days after inspection.</p></details>
+        <details><summary>How can I track my order?</summary><p>Use "Track Order" at the top of the page with your order number, or message us on WhatsApp.</p></details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="wrap f-top">
+    <div>
+      <a href="#" class="logo"><span class="word">PE<svg viewBox="0 0 26 24" aria-hidden="true"><path d="M13 1 25.5 23H.5Z" fill="#E4252C"/><path d="M13 11.5 18.2 20.6H7.8Z" fill="#0F0738"/></svg>KADOR</span><small>EVERYDAY ESSENTIALS, ALL IN ONE PLACE</small></a>
+      <div class="f-contact">
+        <div><svg class="i sm"><use href="#i-pin"/></svg><span>160/D Baganbari, M.A. Halim Sarak, Rupali House, Dhaka Cantonment, Dhaka</span></div>
+        <div><svg class="i sm"><use href="#i-phone"/></svg><span>+880 1740-660404</span></div>
+        <div><svg class="i sm"><use href="#i-send"/></svg><span>info@peakador.com.bd</span></div>
+      </div>
+      <div class="socials"><a href="#" aria-label="Facebook"><svg class="i sm"><use href="#i-fb"/></svg></a><a href="#" aria-label="YouTube"><svg class="i sm"><use href="#i-yt"/></svg></a><a href="#" aria-label="Instagram"><svg class="i sm"><use href="#i-ig"/></svg></a><a href="#" aria-label="WhatsApp"><svg class="i sm fill"><use href="#i-wa"/></svg></a></div>
+    </div>
+    <div><h4>Shop</h4><a href="#">Kitchen &amp; Dining</a><a href="#">Home Appliances</a><a href="#">Gadgets</a><a href="#">Islamic Corner</a><a href="#">Winter Collection</a><a href="#">Combo Offers</a></div>
+    <div><h4>Help</h4><a href="#">Track Order</a><a href="#">Delivery Information</a><a href="#">Return &amp; Refund</a><a href="#">How to Order</a><a href="#">FAQ</a><a href="#">Contact Us</a></div>
+    <div><h4>Company</h4><a href="#">About Peakador</a><a href="#">Our Values</a><a href="#">Privacy Policy</a><a href="#">Terms &amp; Conditions</a><a href="#" class="mp-only">Sell on Peakador</a><a href="#" class="mp-only">Seller Login</a></div>
+    <div>
+      <h4>We accept</h4>
+      <div class="chips"><span>Cash on Delivery</span><span class="bk">bKash</span><span class="ng">Nagad</span><span class="rk">Rocket</span><span>VISA</span><span>Mastercard</span></div>
+      <h4 style="margin-top:18px">Delivery partners</h4>
+      <div class="chips"><span>Pathao</span><span>Steadfast</span><span>RedX</span></div>
+    </div>
+  </div>
+  <div class="wrap f-bottom"><span>© 2026 Peakador. All rights reserved.</span><span>Trade License No: ________ · Made with care in Bangladesh</span></div>
+</footer>
+
+<!-- floating + mobile -->
+<a href="#" class="fab-wa" aria-label="Order on WhatsApp"><svg class="i fill"><use href="#i-wa"/></svg></a>
+<nav class="bottom-nav" aria-label="Mobile">
+  <a href="#" class="on"><svg class="i"><use href="#i-home"/></svg>Home</a>
+  <a href="#"><svg class="i"><use href="#i-grid"/></svg>Categories</a>
+  <a href="#flash"><svg class="i"><use href="#i-zap"/></svg>Deals</a>
+  <a href="#"><svg class="i"><use href="#i-cart"/></svg><span class="count" id="cartCountM">0</span>Cart</a>
+  <a href="#"><svg class="i"><use href="#i-user"/></svg>Account</a>
+</nav>
+<div class="toast" id="toast" role="status"></div>
+
+<!-- DEMO-ONLY controls (remove in production) -->
+<div class="demo" id="demo">
+  <div class="demo-h" id="demoH"><span>DEMO CONTROLS</span><svg class="i sm"><use href="#i-down"/></svg></div>
+  <div class="demo-b">
+    <div class="sw"><span><b>Marketplace mode</b><small>Preview the future multi-vendor UI</small></span><button class="toggle" id="mpToggle" aria-pressed="false" aria-label="Toggle marketplace mode"></button></div>
+    <div class="sw"><span><b>বাংলা (Bangla)</b><small>Switch key labels to Bangla</small></span><button class="toggle" id="bnToggle" aria-pressed="false" aria-label="Toggle Bangla"></button></div>
+  </div>
+</div>
+
+<script>
+const IMG = (id, w = 400, h = w) => `https://images.unsplash.com/${id}?w=${w}&h=${h}&fit=crop&auto=format&q=70`;
+const tk = n => '৳' + n.toLocaleString('en-IN');
+const icon = (id, cls = 'sm') => `<svg class="i ${cls}"><use href="#i-${id}"/></svg>`;
+
+/* ---------- Data (sample) ---------- */
+const CATS = [
+  { n: 'Kitchen & Cooking', bn: 'কিচেন ও রান্না', img: 'photo-1592156328697-079f6ee0cfa5', c: 186, subs: ['Cookware', 'Kitchen tools', 'Storage & jars', 'Knives'] },
+  { n: 'Home Appliances', bn: 'হোম অ্যাপ্লায়েন্স', img: 'photo-1585237672814-8f85a8118bf6', c: 94, subs: ['Kettles', 'Blenders', 'Air fryers', 'Irons'] },
+  { n: 'Winter Care', bn: 'শীতের পণ্য', img: 'photo-1600369672770-985fd30004eb', c: 48, subs: ['Room heaters', 'Blankets', 'Geysers'] },
+  { n: 'Cleaning & Laundry', bn: 'পরিষ্কার ও লন্ড্রি', img: 'photo-1563453392212-326f5e854473', c: 72, subs: ['Cleaners', 'Laundry', 'Floor & bath'] },
+  { n: 'Tableware', bn: 'টেবিলওয়্যার', img: 'photo-1484632152040-840235adc262', c: 65, subs: ['Dinner sets', 'Mugs & cups', 'Glassware'] },
+  { n: 'Gadgets', bn: 'গ্যাজেট', img: 'photo-1618366712010-f4ae9c647dcb', c: 120, subs: ['Earbuds', 'Smart watches', 'Speakers', 'Power banks'] },
+  { n: 'Islamic Corner', bn: 'ইসলামিক কর্নার', img: 'photo-1591624298055-3cfb0aa676c5', c: 58, subs: ['Jaynamaz', 'Tasbih', 'Attar', 'Books'] },
+  { n: 'Pantry & Food', bn: 'খাদ্য ও মুদি', img: 'photo-1716816211590-c15a328a5ff0', c: 83, subs: ['Honey', 'Dates', 'Spices', 'Snacks'] },
+  { n: 'Beauty & Health', bn: 'বিউটি ও হেলথ', img: 'photo-1585945037805-5fd82c2e60b1', c: 77, subs: ['Skincare', 'Hair care', 'Medical equipment'] },
+  { n: 'Baby & Infant', bn: 'শিশু পণ্য', img: 'photo-1747921719174-2d385e2f52b5', c: 41, subs: ['Feeding', 'Bath & care', 'Toys'] },
+  { n: 'Stationery', bn: 'স্টেশনারি', img: 'photo-1585336261022-680e295ce3fe', c: 96, subs: ['School', 'Office', 'Art supplies'] },
+  { n: 'Fitness', bn: 'ফিটনেস', img: 'photo-1638536532686-d610adfc8e5c', c: 33, subs: ['Dumbbells', 'Yoga mats', 'Bands'] },
+  { n: 'Furniture', bn: 'ফার্নিচার', img: 'photo-1580480055273-228ff5388ef8', c: 22, subs: ['Chairs', 'Tables', 'Racks'] },
+  { n: 'Leather', bn: 'লেদার', img: 'photo-1627123424574-724758594e93', c: 37, subs: ['Wallets', 'Belts', 'Bags'] },
+  { n: 'Home Décor', bn: 'হোম ডেকর', img: 'photo-1598764557991-b9f211b73b81', c: 54, subs: ['Plants', 'Candles', 'Lighting'] },
+  { n: 'Lifestyle', bn: 'লাইফস্টাইল', img: 'photo-1553062407-98eeb64c6a62', c: 61, subs: ['Bags', 'Bottles', 'Travel'] },
+];
+
+const SELLERS = ['Peakador Official', 'HomeMart BD', 'Gadget Haat', 'Kitchen Kotha', 'Deen Store', 'FitZone BD'];
+// f: filter group, s: seller index (only visible in marketplace mode)
+const P = [
+  { n: 'Electric Kettle 1.8L Stainless Steel, Auto Cut-off', img: 'photo-1738520420652-0c47cea3922b', f: 'kitchen', p: 1450, o: 1950, r: 4.8, rc: 214, sold: 1320, s: 0, tag: 'Best seller' },
+  { n: 'Room Heater 2000W with Overheat Protection', img: 'photo-1547186577-a3f4fa07c2ef', f: 'home', p: 2990, o: 3800, r: 4.6, rc: 88, sold: 410, s: 1, tag: 'Winter' },
+  { n: 'Digital Air Fryer 4.5L, 8 Presets', img: 'photo-1669385184491-8ab70b39324e', f: 'kitchen', p: 6490, o: 8500, r: 4.7, rc: 132, sold: 640, s: 3 },
+  { n: 'True Wireless Earbuds with ENC & 30h Battery', img: 'photo-1572569511254-d8f925fe2cbb', f: 'gadgets', p: 1350, o: 1990, r: 4.5, rc: 302, sold: 2100, s: 2, tag: 'Hot' },
+  { n: 'Premium Soft Fleece Blanket, Double', img: 'photo-1600369672770-985fd30004eb', f: 'home', p: 1890, o: 2500, r: 4.8, rc: 176, sold: 930, s: 1 },
+  { n: 'Turkish Velvet Jaynamaz (Prayer Mat)', img: 'photo-1591624298055-3cfb0aa676c5', f: 'islamic', p: 850, o: 1100, r: 4.9, rc: 260, sold: 1580, s: 4 },
+  { n: 'Hand Blender 3-in-1, 500W', img: 'photo-1585237672814-8f85a8118bf6', f: 'kitchen', p: 2350, o: 2990, r: 4.6, rc: 95, sold: 520, s: 3 },
+  { n: 'Smart Watch AMOLED, Bluetooth Calling', img: 'photo-1579586337278-3befd40fd17a', f: 'gadgets', p: 2850, o: 3990, r: 4.4, rc: 141, sold: 780, s: 2 },
+  { n: 'Non-stick Frying Pan 26cm, Induction Base', img: 'photo-1592156328697-079f6ee0cfa5', f: 'kitchen', p: 1190, o: 1550, r: 4.7, rc: 120, sold: 860, s: 0 },
+  { n: 'Insulated Water Bottle 750ml, Leak-proof', img: 'photo-1602143407151-7111542de6e8', f: 'lifestyle', p: 690, o: 950, r: 4.8, rc: 198, sold: 1410, s: 0 },
+  { n: 'Crystal Tasbih, 99 Beads', img: 'photo-1720873160840-d5934323bb23', f: 'islamic', p: 350, o: 450, r: 4.9, rc: 88, sold: 990, s: 4 },
+  { n: 'Genuine Leather Wallet for Men', img: 'photo-1627123424574-724758594e93', f: 'lifestyle', p: 990, o: 1450, r: 4.6, rc: 74, sold: 450, s: 0 },
+  { n: 'Ceramic Dinner Set, 18 Pieces', img: 'photo-1484632152040-840235adc262', f: 'kitchen', p: 3490, o: 4500, r: 4.7, rc: 56, sold: 210, s: 3 },
+  { n: 'Portable Bluetooth Speaker, RGB Light', img: 'photo-1589256469067-ea99122bbdc4', f: 'gadgets', p: 1650, o: 2200, r: 4.5, rc: 112, sold: 670, s: 2 },
+  { n: 'Steam Iron 1600W, Ceramic Soleplate', img: 'photo-1540544093-b0880061e1a5', f: 'home', p: 1750, o: 2200, r: 4.5, rc: 63, sold: 300, s: 1 },
+  { n: 'Cotton Bath Towel Set (2 pcs)', img: 'photo-1523471826770-c437b4636fe6', f: 'home', p: 990, o: 1350, r: 4.7, rc: 81, sold: 540, s: 1 },
+  { n: 'Electric Pressure Rice Cooker 5L', img: 'photo-1544233726-9f1d2b27be8b', f: 'kitchen', p: 4990, o: 6200, r: 4.6, rc: 47, sold: 260, s: 3 },
+  { n: 'Wireless Over-ear Headphones, BT 5.3', img: 'photo-1618366712010-f4ae9c647dcb', f: 'gadgets', p: 2190, o: 2990, r: 4.6, rc: 154, sold: 720, s: 2 },
+  { n: 'Pure Sundarbans Honey, 500g', img: 'photo-1587049352851-8d4e89133924', f: 'lifestyle', p: 650, o: 750, r: 4.9, rc: 310, sold: 2400, s: 0, tag: 'Organic' },
+  { n: 'Premium Ajwa Dates, 500g', img: 'photo-1691657917109-c6e027eac44a', f: 'islamic', p: 1200, o: 1450, r: 4.8, rc: 130, sold: 880, s: 4 },
+  { n: 'Glass Storage Jar Set (3 pcs), Airtight', img: 'photo-1594813591867-02e797aa4581', f: 'kitchen', p: 990, o: 1300, r: 4.6, rc: 69, sold: 470, s: 3 },
+  { n: 'Ceramic Coffee Mug, Set of 2', img: 'photo-1616241673111-508b4662c707', f: 'kitchen', p: 550, o: 750, r: 4.7, rc: 92, sold: 610, s: 0 },
+  { n: 'Rechargeable LED Desk Lamp, 3 Modes', img: 'photo-1621447980929-6638614633c8', f: 'home', p: 890, o: 1250, r: 4.5, rc: 58, sold: 330, s: 1 },
+  { n: 'Adjustable Dumbbell Pair, 10kg', img: 'photo-1638536532686-d610adfc8e5c', f: 'lifestyle', p: 2450, o: 2990, r: 4.6, rc: 41, sold: 190, s: 5 },
+  { n: 'Professional Chef Knife 8"', img: 'photo-1614362705324-8da11fd16754', f: 'kitchen', p: 1350, o: 1800, r: 4.7, rc: 38, sold: 230, s: 3 },
+  { n: 'Laptop Backpack, Water-resistant', img: 'photo-1553062407-98eeb64c6a62', f: 'lifestyle', p: 1590, o: 2100, r: 4.6, rc: 77, sold: 510, s: 0 },
+  { n: 'Multi-surface Cleaning Spray Kit', img: 'photo-1563453392212-326f5e854473', f: 'home', p: 790, o: 990, r: 4.5, rc: 49, sold: 380, s: 1 },
+  { n: 'Executive Fountain Pen', img: 'photo-1585336261022-680e295ce3fe', f: 'lifestyle', p: 450, o: 600, r: 4.6, rc: 33, sold: 220, s: 0 },
+];
+P.forEach((x, i) => x.id = i);
+
+/* ---------- State ---------- */
+let lang = 'en';
+const cart = { n: 0, t: 0 };
+const wish = new Set();
+const L = { add: ['Add to cart', 'কার্টে যোগ করুন'], sold: ['sold', 'বিক্রি'], left: ['left', 'বাকি'], dhaka: ['Dhaka 24h', 'ঢাকায় ২৪ঘ'] };
+const t = k => L[k][lang === 'bn' ? 1 : 0];
+
+/* ---------- Product card ---------- */
+function card(x, { flash = false } = {}) {
+  const off = Math.round((1 - x.p / x.o) * 100);
+  const stockLeft = Math.max(4, Math.round(x.sold % 37) + 3);
+  const pct = Math.min(92, Math.round(x.sold / (x.sold + stockLeft * 12) * 100));
+  return `<article class="card">
+    <div class="card-media">
+      <img loading="lazy" src="${IMG(x.img)}" alt="${x.n}">
+      ${off > 0 ? `<span class="off">-${off}%</span>` : ''}
+      ${x.tag && !flash ? `<span class="tag">${x.tag}</span>` : ''}
+      <button class="wish ${wish.has(x.id) ? 'on' : ''}" data-wish="${x.id}" aria-label="Add to wishlist">${icon('heart')}</button>
+    </div>
+    <div class="card-body">
+      <div class="seller mp-only">${icon('store', 'xs')} ${SELLERS[x.s]} <span class="v">${icon('check', 'xs')}</span></div>
+      <h3 class="card-title">${x.n}</h3>
+      <div class="rating"><svg class="i xs fill star"><use href="#i-star"/></svg><b>${x.r}</b> (${x.rc}) · ${x.sold.toLocaleString('en-IN')} ${t('sold')}</div>
+      <div class="price"><b>${tk(x.p)}</b><s>${tk(x.o)}</s></div>
+      ${flash
+        ? `<div class="stock"><span>${stockLeft} ${t('left')}</span><div class="bar"><i style="width:${pct}%"></i></div></div>`
+        : `<div class="meta"><span class="cod">COD</span><span class="eta">${icon('truck', 'xs')} ${t('dhaka')}</span></div>`}
+      <button class="add" data-add="${x.id}">${icon('plus', 'xs')} ${t('add')}</button>
+    </div>
+  </article>`;
+}
+
+/* ---------- Render ---------- */
+const $ = id => document.getElementById(id);
+let bestFilter = 'all';
+function render() {
+  $('flashRow').innerHTML = [0, 1, 3, 4, 2, 7, 5, 13].map(i => card(P[i], { flash: true })).join('');
+  const best = P.filter(x => bestFilter === 'all' || x.f === bestFilter).sort((a, b) => b.sold - a.sold).slice(0, 12);
+  $('bestGrid').innerHTML = best.map(x => card(x)).join('');
+  $('kitchenRow').innerHTML = P.filter(x => x.f === 'kitchen').map(x => card(x)).join('');
+  $('gadgetRow').innerHTML = P.filter(x => x.f === 'gadgets').concat([P[9], P[22], P[25]]).map(x => card(x)).join('');
+}
+
+function renderStatic() {
+  const cn = c => lang === 'bn' ? c.bn : c.n;
+  $('sideCats').innerHTML = CATS.slice(0, 11).map(c => `<a href="#"><img src="${IMG(c.img, 64)}" alt="">${cn(c)}${icon('right', 'xs')}</a>`).join('');
+  $('catRow').innerHTML = CATS.map(c => `<a href="#" class="cat"><span class="ring"><img loading="lazy" src="${IMG(c.img, 200)}" alt="${c.n}"></span><span>${cn(c)}<small>${c.c} items</small></span></a>`).join('');
+  $('mega').innerHTML = CATS.slice(0, 12).map(c => `<div><h4><img src="${IMG(c.img, 64)}" alt="">${cn(c)}</h4>${c.subs.map(s => `<a href="#">${s}</a>`).join('')}</div>`).join('');
+  const subs = [['Cookware', 'photo-1592156328697-079f6ee0cfa5', 64], ['Appliances', 'photo-1738520420652-0c47cea3922b', 48], ['Dinnerware', 'photo-1484632152040-840235adc262', 39], ['Storage', 'photo-1594813591867-02e797aa4581', 27], ['Knives & Tools', 'photo-1614362705324-8da11fd16754', 31], ['Mugs & Cups', 'photo-1616241673111-508b4662c707', 22]];
+  $('subcats').innerHTML = subs.map(([n, img, c]) => `<a href="#" class="subcat"><img src="${IMG(img, 80)}" alt=""><span>${n}<small>${c} items</small></span></a>`).join('');
+}
+
+/* Live orders ticker (sample data) */
+const AREAS = ['Mirpur', 'Uttara', 'Chattogram', 'Sylhet', 'Dhanmondi', 'Gazipur', 'Khulna', 'Rajshahi', 'Bashundhara', 'Cumilla', 'Narayanganj', 'Mohammadpur'];
+const tickItems = AREAS.map((a, i) => { const x = P[(i * 5) % P.length]; return `<div class="lo"><img src="${IMG(x.img, 80)}" alt=""><span><b>${x.n.split(',')[0]}</b><small>Customer from ${a} · ${2 + i * 3} min ago</small></span></div>`; }).join('');
+$('ticker').innerHTML = tickItems + tickItems;
+
+/* Stores (marketplace preview) */
+const STORES = [['Peakador Official', 'PK', '#1B0D57', '4.9', '1.2k'], ['HomeMart BD', 'HM', '#E4252C', '4.7', '640'], ['Gadget Haat', 'GH', '#0F9D58', '4.6', '890'], ['Kitchen Kotha', 'KK', '#B76E00', '4.8', '410'], ['Deen Store', 'DS', '#0B6E4F', '4.9', '320'], ['FitZone BD', 'FZ', '#7A3BD1', '4.5', '150']];
+$('storeGrid').innerHTML = STORES.map(([n, i, c, r, p]) => `<div class="store"><div class="cover" style="background:linear-gradient(120deg,${c},${c}99)"></div><div class="lg" style="background:${c}">${i}</div><b>${n} <span style="color:#1877F2">${icon('check', 'xs')}</span></b><small>★ ${r} · ${p} products</small><a href="#" class="btn navy">Visit store</a></div>`).join('');
+
+/* ---------- Interactions ---------- */
+document.addEventListener('click', e => {
+  const add = e.target.closest('[data-add]');
+  if (add) {
+    const x = P[+add.dataset.add];
+    cart.n++; cart.t += x.p;
+    $('cartCount').textContent = $('cartCountM').textContent = cart.n;
+    $('cartTotal').textContent = tk(cart.t);
+    toast(`Added to cart: ${x.n.split(',')[0]}`);
+    return;
+  }
+  const w = e.target.closest('[data-wish]');
+  if (w) {
+    const id = +w.dataset.wish;
+    wish.has(id) ? wish.delete(id) : wish.add(id);
+    document.querySelectorAll(`[data-wish="${id}"]`).forEach(b => b.classList.toggle('on', wish.has(id)));
+    $('wishCount').textContent = wish.size;
+    return;
+  }
+  const tab = e.target.closest('#tabs button');
+  if (tab) {
+    document.querySelectorAll('#tabs button').forEach(b => b.classList.toggle('on', b === tab));
+    bestFilter = tab.dataset.f; render();
+  }
+});
+
+let toastT;
+function toast(msg) {
+  const el = $('toast');
+  el.innerHTML = `<svg class="i sm" style="color:#22C55E"><use href="#i-check"/></svg>${msg}`;
+  el.classList.add('show'); clearTimeout(toastT);
+  toastT = setTimeout(() => el.classList.remove('show'), 2200);
+}
+
+/* Slider */
+const slides = [...document.querySelectorAll('.slide')];
+let cur = 0, auto;
+$('dots').innerHTML = slides.map((_, i) => `<button aria-label="Slide ${i + 1}" class="${i ? '' : 'on'}"></button>`).join('');
+const dots = [...$('dots').children];
+function go(i) { cur = (i + slides.length) % slides.length; slides.forEach((s, k) => s.classList.toggle('on', k === cur)); dots.forEach((d, k) => d.classList.toggle('on', k === cur)); }
+dots.forEach((d, i) => d.onclick = () => { go(i); restart(); });
+document.querySelectorAll('.sl-arrows button').forEach(b => b.onclick = () => { go(cur + +b.dataset.dir); restart(); });
+function restart() { clearInterval(auto); auto = setInterval(() => go(cur + 1), 5500); }
+restart();
+
+/* Flash countdown to midnight */
+function tick() {
+  const now = new Date(), end = new Date(now); end.setHours(24, 0, 0, 0);
+  let s = Math.floor((end - now) / 1000);
+  const pad = n => String(n).padStart(2, '0');
+  $('tH').textContent = pad(Math.floor(s / 3600)); $('tM').textContent = pad(Math.floor(s % 3600 / 60)); $('tS').textContent = pad(s % 60);
+}
+tick(); setInterval(tick, 1000);
+
+/* Sticky header shadow */
+addEventListener('scroll', () => $('head').classList.toggle('scrolled', scrollY > 10), { passive: true });
+
+/* Language */
+function setLang(l) {
+  lang = l;
+  document.documentElement.lang = l;
+  document.body.classList.toggle('bn', l === 'bn');
+  document.querySelectorAll('[data-bn]').forEach(el => {
+    if (el.dataset.en === undefined) el.dataset.en = el.innerHTML;
+    el.innerHTML = l === 'bn' ? el.dataset.bn : el.dataset.en;
+  });
+  const si = document.querySelector('[data-bn-ph]');
+  if (!si.dataset.enPh) si.dataset.enPh = si.placeholder;
+  si.placeholder = l === 'bn' ? si.dataset.bnPh : si.dataset.enPh;
+  document.querySelectorAll('.lang button').forEach(b => b.classList.toggle('on', b.dataset.lang === l));
+  $('bnToggle').classList.toggle('on', l === 'bn');
+  $('bnToggle').setAttribute('aria-pressed', l === 'bn');
+  renderStatic(); render();
+}
+document.querySelectorAll('.lang button').forEach(b => b.onclick = () => setLang(b.dataset.lang));
+$('bnToggle').onclick = () => setLang(lang === 'bn' ? 'en' : 'bn');
+
+/* Marketplace mode (future multi-vendor preview) */
+$('mpToggle').onclick = function () {
+  const on = document.body.classList.toggle('mp');
+  this.classList.toggle('on', on); this.setAttribute('aria-pressed', on);
+  toast(on ? 'Marketplace mode ON: seller names, stores & seller sign-up shown' : 'Single-store mode (launch version)');
+};
+$('demoH').onclick = () => $('demo').classList.toggle('min');
+if (matchMedia('(max-width:640px)').matches) $('demo').classList.add('min');
+
+renderStatic(); render();
+</script>
+</body>
+</html>
